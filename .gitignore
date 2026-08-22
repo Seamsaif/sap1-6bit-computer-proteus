@@ -1,0 +1,23 @@
+# Operating-system metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Proteus machine-specific workspace / backups
+*.workspace
+*.pdsbak
+*.bak
+Project Backups/
+
+# Duplicate/distribution archives
+*.zip
+*.rar
+*.7z
+
+# Temporary files
+*.tmp
+*.temp
+~$*
+
+# Keep large raw captures outside the repository
+raw_media/
